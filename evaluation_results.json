@@ -1,0 +1,110 @@
+{
+  "overall_metrics": {
+    "cer": {
+      "mean": 0.030303030303030304,
+      "min": 0.0,
+      "max": 0.06060606060606061
+    },
+    "wer": {
+      "mean": 0.07142857142857142,
+      "min": 0.0,
+      "max": 0.14285714285714285
+    },
+    "char_precision": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "char_recall": {
+      "mean": 0.9696969696969697,
+      "min": 0.9393939393939394,
+      "max": 1.0
+    },
+    "char_f1": {
+      "mean": 0.984375,
+      "min": 0.96875,
+      "max": 1.0
+    },
+    "word_precision": {
+      "mean": 0.9285714285714286,
+      "min": 0.8571428571428571,
+      "max": 1.0
+    },
+    "word_recall": {
+      "mean": 0.9285714285714286,
+      "min": 0.8571428571428571,
+      "max": 1.0
+    },
+    "word_f1": {
+      "mean": 0.9285714285714286,
+      "min": 0.8571428571428571,
+      "max": 1.0
+    }
+  },
+  "individual_results": [
+    {
+      "index": 1,
+      "reference": "আমি hello 🌈 বাংলায় katha bolchi 🚀",
+      "hypothesis": "আমি hello 🌈 বাংলায় kat bolchi 🚀",
+      "cer": 0.06060606060606061,
+      "wer": 0.14285714285714285,
+      "char_precision": 1.0,
+      "char_recall": 0.9393939393939394,
+      "char_f1": 0.96875,
+      "word_precision": 0.8571428571428571,
+      "word_recall": 0.8571428571428571,
+      "word_f1": 0.8571428571428571,
+      "ref_tokens": [
+        "আমি",
+        "hello",
+        "🌈",
+        "বাংলায",
+        "katha",
+        "bolchi",
+        "🚀"
+      ],
+      "hyp_tokens": [
+        "আমি",
+        "hello",
+        "🌈",
+        "বাংলায",
+        "kat",
+        "bolchi",
+        "🚀"
+      ],
+      "char_distance": 2,
+      "word_distance": 1
+    },
+    {
+      "index": 2,
+      "reference": "I love bangla 🌈 language বাংলা",
+      "hypothesis": "I love bangla 🌈 language বাংলা",
+      "cer": 0.0,
+      "wer": 0.0,
+      "char_precision": 1.0,
+      "char_recall": 1.0,
+      "char_f1": 1.0,
+      "word_precision": 1.0,
+      "word_recall": 1.0,
+      "word_f1": 1.0,
+      "ref_tokens": [
+        "i",
+        "love",
+        "bangla",
+        "🌈",
+        "language",
+        "বাংলা"
+      ],
+      "hyp_tokens": [
+        "i",
+        "love",
+        "bangla",
+        "🌈",
+        "language",
+        "বাংলা"
+      ],
+      "char_distance": 0,
+      "word_distance": 0
+    }
+  ]
+}

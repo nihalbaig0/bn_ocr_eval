@@ -1,16 +1,4 @@
 [
-    {
-        "polygon": [
-            100,
-            100,
-            200,
-            100,
-            200,
-            200,
-            100,
-            200
-        ],
-        "text": "বয় অা ড়",
-        "score": 0.95
-    }
+    {"text": "আমি hello 🌈 বাংলায় kat bolchi 🚀"},
+    {"text": "I love bangla 🌈 language বাংলা"}
 ]
