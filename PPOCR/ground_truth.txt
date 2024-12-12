@@ -1,0 +1,2 @@
+image1.jpg    [{"transcription": "বাংলা", "points": [[10,10],[100,10],[100,50],[10,50]]}]
+image2.jpg    [{"transcription": "টেক্সট", "points": [[15,15],[95,15],[95,45],[15,45]]}]
